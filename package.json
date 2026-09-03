@@ -1,6 +1,6 @@
 {
   "name": "@chillicream/nitro-schema-download",
-  "version": "16.1.4-p.6",
+  "version": "16.6.3",
   "type": "module",
   "repository": {
     "type": "git",
@@ -23,6 +23,6 @@
     "@actions/exec": "^3.0.0",
     "@actions/github": "^9.0.0",
     "@actions/tool-cache": "^4.0.0",
-    "@chillicream/nitro-github-actions": "0.0.5"
+    "@chillicream/nitro-github-actions": "0.0.6"
   }
 }
